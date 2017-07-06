@@ -16,8 +16,23 @@ the workspace name is: wksp-helloworld
 5. Use the terminal:
 `cd laravel`
 
-6. Create the git hub repository using `git init`
-See Adding an existing project to [GitHub using the command line](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/)
+# Connect the project to Git
+
+1. Login on [GitHub](https://github.com/)
+If you don't have an account, just create one.
+
+2. [Create a repo](https://help.github.com/articles/create-a-repo/)
+This will be your remote.
+
+3. Create the git hub repository using `git init`
+See [Adding an existing project to GitHub using the command line](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/)
+
+4. Git pull
+
+5. Git push
+
+6. [Resolve merge conflits](https://help.github.com/articles/resolving-a-merge-conflict-using-the-command-line/)
+
 
 
 
