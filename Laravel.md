@@ -10,7 +10,7 @@ Composer is a tool for dependency management in PHP. It allows you to declare th
 ## [Laravel - Basic configuration](https://www.tutorialspoint.com/laravel/laravel_configuration.htm)
 After installing Laravel, the first thing we need to do is to set the write permission for the directory storage and bootstrap/cache.
 
-Generate Application key to secure session and other encrypted data. If the root directory doesn’t contain the .env file then rename the `.env.example` to `.env` file,`mv .env.example .env` and execute the following command `php artisan key:generate` where you have installed Laravel. The newly generated key can be seen in the `.env` file.
+Generate Application key to secure session and other encrypted data. If the root directory doesn’t contain the .env file then rename the `.env.example` to `.env` file,`mv .env.example .env`, and execute the following command `php artisan key:generate` where you have installed Laravel. The newly generated key can be seen in the `.env` file.
 
 
 
