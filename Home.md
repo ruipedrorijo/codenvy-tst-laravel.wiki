@@ -11,5 +11,11 @@ the workspace name is: wksp-helloworld
 
 3. Use the workspace by clicking __wksp-helloworld__
 
-4. 
+4. Use the Eclipse IDE __Eclipse Che__ to create the laravel project
+
+5. Use the terminal:
+`cd laravel`
+
+6. Create the git hub repository using `git init`
+
 
