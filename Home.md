@@ -24,7 +24,7 @@ If you don't have an account, just create one.
 2. [Create a repo](https://help.github.com/articles/create-a-repo/)
 This will be your remote.
 
-3. Create the git hub repository using `git init`
+3. Create the git hub repository using `git init` in the terminal of Codenv
 See [Adding an existing project to GitHub using the command line](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/)
 
 4. [Git pull](https://help.github.com/articles/fetching-a-remote/#pull)
