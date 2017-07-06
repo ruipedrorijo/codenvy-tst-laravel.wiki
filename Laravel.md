@@ -7,6 +7,9 @@ Composer is a tool for dependency management in PHP. It allows you to declare th
 
 ## [Laravel - Application Structure](https://www.tutorialspoint.com/laravel/laravel_application_structure.htm)
 
+## [Laravel - Basic configuration](https://www.tutorialspoint.com/laravel/laravel_configuration.htm)
+
+
 
 
 
