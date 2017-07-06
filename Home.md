@@ -8,7 +8,7 @@ In this case I used _Bitnami Laravel_ that uses:
 * MariaDB 10.1.14
 * PHP 7.0.10
 
-the workspace name is: wksp-helloworld
+the workspace name is: __wksp-helloworld__
 
 3. Use the workspace by clicking __wksp-helloworld__
 
