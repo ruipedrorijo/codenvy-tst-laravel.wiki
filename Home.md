@@ -27,9 +27,9 @@ This will be your remote.
 3. Create the git hub repository using `git init`
 See [Adding an existing project to GitHub using the command line](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/)
 
-4. Git pull
+4. [Git pull](https://help.github.com/articles/fetching-a-remote/#pull)
 
-5. Git push
+5. [Git push](https://help.github.com/articles/pushing-to-a-remote/)
 
 6. [Resolve merge conflits](https://help.github.com/articles/resolving-a-merge-conflict-using-the-command-line/)
 
