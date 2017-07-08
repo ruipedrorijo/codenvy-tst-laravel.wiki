@@ -30,9 +30,9 @@ Maintenance mode
 
     php artisan down
 
-to recover from maintenance mode 
+to recover from maintenance mode
 
-   php artisan up
+    php artisan up
 
 Laravel check version
 
