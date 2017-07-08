@@ -15,14 +15,14 @@ The Global Middleware will run on every HTTP request of the application, whereas
 
 To register the global middleware, list the class at the end of $middleware property.
 
-`protected $middleware = [
-   \Illuminate\Foundation\Http\Middleware\CheckForMaintenanceMode::class,
-   \App\Http\Middleware\EncryptCookies::class,
-   \Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse::class,
-   \Illuminate\Session\Middleware\StartSession::class,
-   \Illuminate\View\Middleware\ShareErrorsFromSession::class,
-   \App\Http\Middleware\VerifyCsrfToken::class,
-];`
+    protected $middleware = [
+       \Illuminate\Foundation\Http\Middleware\CheckForMaintenanceMode::class,
+       \App\Http\Middleware\EncryptCookies::class,
+       \Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse::class,
+       \Illuminate\Session\Middleware\StartSession::class,
+       \Illuminate\View\Middleware\ShareErrorsFromSession::class,
+       \App\Http\Middleware\VerifyCsrfToken::class,
+   ];
 
 To register the route specific middleware, add the key and value to $routeMiddleware property.
 
@@ -31,3 +31,6 @@ To register the route specific middleware, add the key and value to $routeMiddle
    'auth.basic' => \Illuminate\Auth\Middleware\AuthenticateWithBasicAuth::class,
    'guest' => \App\Http\Middleware\RedirectIfAuthenticated::class,
 ];`
+
+***
+asad
