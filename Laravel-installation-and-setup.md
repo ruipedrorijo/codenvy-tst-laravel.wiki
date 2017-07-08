@@ -28,7 +28,9 @@ If you have PHP installed locally and you would like to use PHP's built-in devel
 
 Maintenance mode
     php artisan down
-to recover from maintenance mode `php artisan up`
+
+to recover from maintenance mode 
+   php artisan up
 
 Laravel check version
     php artisan --version
