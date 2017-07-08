@@ -22,15 +22,15 @@ To register the global middleware, list the class at the end of $middleware prop
        \Illuminate\Session\Middleware\StartSession::class,
        \Illuminate\View\Middleware\ShareErrorsFromSession::class,
        \App\Http\Middleware\VerifyCsrfToken::class,
-   ];
+       ];
 
 To register the route specific middleware, add the key and value to $routeMiddleware property.
 
-`protected $routeMiddleware = [
-   'auth' => \App\Http\Middleware\Authenticate::class,
-   'auth.basic' => \Illuminate\Auth\Middleware\AuthenticateWithBasicAuth::class,
-   'guest' => \App\Http\Middleware\RedirectIfAuthenticated::class,
-];`
+    protected $routeMiddleware = [
+       'auth' => \App\Http\Middleware\Authenticate::class,
+       'auth.basic' => \Illuminate\Auth\Middleware\AuthenticateWithBasicAuth::class,
+       'guest' => \App\Http\Middleware\RedirectIfAuthenticated::class,
+    ];
 
 ***
-asad
+> The only way to learn something is by doing it
