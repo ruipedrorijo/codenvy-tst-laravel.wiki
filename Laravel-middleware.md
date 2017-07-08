@@ -4,6 +4,8 @@ Middleware can be created by executing the following command:
 
 `php artisan make:middleware <middleware-name>`
 
+(this is copy and paste from the link: https://www.tutorialspoint.com/laravel/laravel_middleware.htm)
+
 Register Middleware
 We need to register each and every middleware before using it. There are two types of Middleware in Laravel.
 
@@ -21,6 +23,7 @@ To register the global middleware, list the class at the end of $middleware prop
    \Illuminate\View\Middleware\ShareErrorsFromSession::class,
    \App\Http\Middleware\VerifyCsrfToken::class,
 ];`
+
 To register the route specific middleware, add the key and value to $routeMiddleware property.
 
 `protected $routeMiddleware = [
