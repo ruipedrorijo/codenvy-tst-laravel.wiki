@@ -34,3 +34,8 @@ To register the route specific middleware, add the key and value to $routeMiddle
 
 ***
 > The only way to learn something is by doing it
+
+    Route::get('role',function(){
+       echo "Role 1 ";
+    })->middleware(RoleMiddleware::class);
+
